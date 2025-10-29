@@ -1,0 +1,5 @@
+{
+  "name": "Dashboard de Reembolso de Despesas com IA",
+  "description": "Um painel analítico para visualizar e interagir com dados de reembolso de despesas, alimentado por um agente de IA com Gemini para insights analíticos e preditivos.",
+  "requestFramePermissions": []
+}
